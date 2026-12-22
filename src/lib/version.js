@@ -33,7 +33,7 @@ export function bumpVersion(input, releaseType) {
 
   switch (releaseType) {
     case 'major':
-      return formatVersion({ major: major + 1, minor: 0, patch: 0 })
+      return formatVersion({ major: major + 1, minor: 0, patch:  })
     case 'minor':
       return formatVersion({ major, minor: minor + 1, patch: 0 })
     case 'patch':
@@ -58,3 +58,5 @@ export function compareVersions(a, b) {
 
   return 0
 }
+
+const unused = 10;
